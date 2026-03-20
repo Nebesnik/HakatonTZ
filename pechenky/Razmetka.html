@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЫЫЫЫ</title>
+    <link rel="stylesheet" href="Stili.css">
+</head>
+<body>
+    <div class="app">
+        <h1>Супер-пупер-задачник</h1>
+        <div class="add-task">
+            <input type="text" id="taskInput" placeholder="Введите задачу">
+            <button id="addBtn">Добавить</button>
+        </div>
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="active">Активные</button>
+            <button class="filter-btn" data-filter="done">Выполненные</button>
+        </div>
+        <ul id="taskList"></ul>
+        <div class="info">
+            <span id="taskCount">задач 0</span>
+            <button id="clearDoneBtn">Удалить выполненные</button>
+        </div>
+    </div>
+    <script src="Logika.js"></script>
+</body>
+</html>
